@@ -53,3 +53,12 @@ dkms.conf
 
 # debug information files
 *.dwo
+
+# Large packaged binaries and build outputs
+frontend/Windows-x64/
+esp32/build/
+
+# Keep STM32 reference firmware hex images
+!STM32H7/*.hex
+!STM32H7/MDK-ARM/STM32H743/STM32H743.hex
+

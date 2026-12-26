@@ -1,0 +1,56 @@
+{
+  "summary": {
+    "seconds": 7.209,
+    "frames": 982,
+    "first": 80423,
+    "last": 81404,
+    "device_seconds": 0.981005,
+    "rate": 136.21,
+    "crc": 0,
+    "gaps": 0,
+    "resets": 0,
+    "max_pause_ms": 3011.67,
+    "p99_ms": 1927.81,
+    "per_second": [
+      522,
+      170,
+      0,
+      187,
+      103,
+      0,
+      0
+    ]
+  },
+  "status": [
+    {
+      "ssid": "ePath_AP",
+      "ip": "192.168.4.1",
+      "port": 8080,
+      "src": "stm32",
+      "frames": 0,
+      "uart_frames": 22391,
+      "uart_bytes": 1253930,
+      "q_drops": 0,
+      "uart_err": 0,
+      "up_s": 22,
+      "queued": 0,
+      "peak": 0,
+      "batch": 16
+    },
+    {
+      "ssid": "ePath_AP",
+      "ip": "192.168.4.1",
+      "port": 8080,
+      "src": "stm32",
+      "frames": 828,
+      "uart_frames": 23638,
+      "uart_bytes": 1323762,
+      "q_drops": 0,
+      "uart_err": 0,
+      "up_s": 23,
+      "queued": 402,
+      "peak": 402,
+      "batch": 16
+    }
+  ]
+}

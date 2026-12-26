@@ -1,0 +1,40 @@
+{
+  "summary": {
+    "seconds": 6.073,
+    "frames": 359,
+    "first": 115977,
+    "last": 116335,
+    "device_seconds": 0.358,
+    "rate": 59.12,
+    "crc": 0,
+    "gaps": 0,
+    "resets": 0,
+    "max_pause_ms": 4210.06,
+    "p99_ms": 1082.47,
+    "per_second": [
+      179,
+      180,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "status": [
+    {
+      "ssid": "ePath_AP",
+      "ip": "192.168.4.1",
+      "port": 8080,
+      "src": "stm32",
+      "frames": 1253,
+      "uart_frames": 57950,
+      "uart_bytes": 3245234,
+      "q_drops": 4388,
+      "uart_err": 0,
+      "up_s": 58,
+      "queued": 1536,
+      "peak": 1536,
+      "batch": 16
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+menu "ePath 网关配置"
+
+    config EPATH_WIFI_SSID
+        string "SoftAP SSID"
+        default "ESP32A"
+        help
+            本板热点名。请先从电脑连接 ESP32A。
+
+    config EPATH_WIFI_PASSWORD
+        string "SoftAP 密码"
+        default "12345678"
+        help
+            WPA2 密码，至少 8 位；上位机侧约定为 12345678。
+
+    config EPATH_TCP_PORT
+        int "TCP 服务端口"
+        default 8080
+        range 1 65535
+        help
+            上位机连接 192.168.4.1:8080。
+
+    config EPATH_UART_BAUD
+        int "STM32 串口波特率"
+        default 921600
+        range 9600 3000000
+        help
+            原理图 P2 页约定 USART3 921600 8N1，无硬件流控。
+
+endmenu

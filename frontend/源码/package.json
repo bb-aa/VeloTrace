@@ -1,0 +1,93 @@
+{
+  "name": "eesix-vue",
+  "private": true,
+  "version": "0.1.0",
+  "description": "EESIX 车辆测试与工程分析 · Vue3 界面 + 串口接入",
+  "homepage": "https://eesix.example.com",
+  "author": "EESIX",
+  "main": "electron/main.js",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "desktop": "node scripts/dev-electron.cjs",
+    "icon": "node scripts/make-icon.cjs",
+    "smoke": "node scripts/smoke-test.cjs",
+    "test": "vitest run",
+    "dist": "npm run build && electron-builder",
+    "dist:win": "npm run build && electron-builder --win",
+    "dist:win:nosign": "npm run build && electron-builder --win -c.win.signAndEditExecutable=false",
+    "dist:linux": "npm run build && electron-builder --linux"
+  },
+  "dependencies": {
+    "leaflet": "^1.9.4",
+    "sql.js": "^1.17.0",
+    "vue": "^3.5.13"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.2.1",
+    "electron": "^33.4.11",
+    "electron-builder": "^25.1.8",
+    "fake-indexeddb": "^6.2.9",
+    "vite": "^6.0.7",
+    "vitest": "^2.1.9"
+  },
+  "build": {
+    "appId": "com.eesix.vehicle",
+    "productName": "EESIX",
+    "directories": {
+      "output": "release",
+      "buildResources": "build"
+    },
+    "files": [
+      "dist/**/*",
+      "electron/**/*",
+      "database/eesix.db",
+      "package.json",
+      "!node_modules/sql.js/dist/*.zip",
+      "!node_modules/sql.js/dist/sql-asm*",
+      "!node_modules/sql.js/dist/*debug*",
+      "!node_modules/sql.js/dist/sql-wasm-inline*",
+      "!node_modules/sql.js/dist/sql-wasm-browser*",
+      "!node_modules/sql.js/dist/worker*"
+    ],
+    "asar": true,
+    "win": {
+      "icon": "build/icon.png",
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        },
+        {
+          "target": "portable",
+          "arch": [
+            "x64"
+          ]
+        }
+      ]
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "shortcutName": "EESIX 车辆测试"
+    },
+    "portable": {
+      "artifactName": "EESIX-Portable-${version}.${ext}"
+    },
+    "linux": {
+      "target": [
+        "AppImage",
+        "deb"
+      ],
+      "category": "Science",
+      "maintainer": "EESIX",
+      "executableName": "eesix",
+      "icon": "build/icon.png"
+    }
+  }
+}

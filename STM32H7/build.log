@@ -1,0 +1,944 @@
+*** Using Compiler '5.06 update 4 (build 528)', folder: 'F:\keil5\ARM\ARMCLANG\Bin'
+Rebuild target 'STM32H743'
+ArmClang: error: unable to execute command: Couldn't execute program 'F:\keil5\ARM\ARMCLANG\Bin\armasm.exe': {无效的系统 DLL 重定位} 系统 DLL hs 在内存中重定位。应用程序将不能正常运行。 由于 DLL hs 占用了为 Windows 系统 DLL 保存的地址范围而产生了错误。应当与提供该 DLL 的供应商联系以得到新的 DLL。  (0x26F)
+assembling startup_stm32h743xx.s...
+compiling diskio.c...
+../Core/Src/spi.c(21): warning: In file included from...../Core/Inc\spi.h(29): warning: In file included from...../Core/Inc/main.h(30): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal.h(29): warning: In file included from...../Core/Inc\stm32h7xx_hal_conf.h(334): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal_flash.h(707): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h(179): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h(233): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h(866): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+../Core/Src/spi.c(21): warning: In file included from...../Core/Inc\spi.h(29): warning: In file included from...../Core/Inc/main.h(30): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal.h(29): warning: In file included from...../Core/Inc\stm32h7xx_hal_conf.h(446): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal_spi.h(201): warning: padding struct 'struct __SPI_HandleTypeDef' with 2 bytes to align 'ErrorCode' [-Wpadded]
+  __IO uint32_t              ErrorCode;                    /*!< SPI Error code                           */
+                             ^
+../Core/Src/spi.c(21): warning: In file included from...../Core/Inc\spi.h(29): warning: In file included from...../Core/Inc/main.h(30): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal.h(29): warning: In file included from...../Core/Inc\stm32h7xx_hal_conf.h(254): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal_dma.h(146): warning: padding struct 'struct __DMA_HandleTypeDef' with 2 bytes to align 'Parent' [-Wpadded]
+  void                            *Parent;                                                          /*!< Parent object state                           */
+                                   ^
+5 warnings generated.
+compiling spi.c...
+../Core/Src/epath_tx.c(13): warning: In file included from...../Core/Inc\usart.h(29): warning: In file included from...../Core/Inc/main.h(30): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal.h(29): warning: In file included from...../Core/Inc\stm32h7xx_hal_conf.h(334): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal_flash.h(707): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h(179): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h(233): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h(866): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+../Core/Src/epath_tx.c(13): warning: In file included from...../Core/Inc\usart.h(29): warning: In file included from...../Core/Inc\main.h(30): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal.h(29): warning: In file included from...../Core/Inc\stm32h7xx_hal_conf.h(254): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal_dma.h(146): warning: padding struct 'struct __DMA_HandleTypeDef' with 2 bytes to align 'Parent' [-Wpadded]
+  void                            *Parent;                                                          /*!< Parent object state                           */
+                                   ^
+../Core/Src/epath_tx.c(13): warning: In file included from...../Core/Inc\usart.h(29): warning: In file included from...../Core/Inc\main.h(30): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal.h(29): warning: In file included from...../Core/Inc\stm32h7xx_hal_conf.h(462): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal_uart.h(242): warning: padding struct 'struct __UART_HandleTypeDef' with 2 bytes to align 'FifoMode' [-Wpadded]
+  uint32_t                 FifoMode;                 /*!< Specifies if the FIFO mode is being used.
+                           ^
+../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal_uart.h(263): warning: padding struct 'struct __UART_HandleTypeDef' with 3 bytes to align 'gState' [-Wpadded]
+  __IO HAL_UART_StateTypeDef    gState;              /*!< UART state information related to global Handle management
+                                ^
+../Core/Src/epath_tx.c(210): warning: no previous prototype for function 'DMA1_Stream0_IRQHandler' [-Wmissing-prototypes]
+void DMA1_Stream0_IRQHandler(void)
+     ^
+../Core/Src/epath_tx.c(210): note: declare 'static' if the function is not intended to be used outside of this translation unit
+void DMA1_Stream0_IRQHandler(void)
+^
+static 
+7 warnings generated.
+compiling epath_tx.c...
+../Core/Src/sd_log.c(7): warning: In file included from...../Core/Inc\main.h(30): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal.h(29): warning: In file included from...../Core/Inc\stm32h7xx_hal_conf.h(334): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal_flash.h(707): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h(179): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h(233): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h(866): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+../Core/Src/sd_log.c(5): warning: In file included from...../Middlewares/FatFs/src\ff.h(159): warning: padding struct 'FIL' with 2 bytes to align 'fptr' [-Wpadded]
+        FSIZE_t fptr;                   /* File read/write pointer (Zeroed on file open) */
+                ^
+../Middlewares/FatFs/src\ff.h(91): warning: padding struct 'FATFS' with 1 byte to align 'id' [-Wpadded]
+        WORD    id;                             /* File system mount ID */
+                ^
+../Middlewares/FatFs/src\ff.h(197): warning: padding size of 'FILINFO' with 2 bytes to alignment boundary [-Wpadded]
+typedef struct {
+        ^
+6 warnings generated.
+compiling sd_log.c...
+../Core/Src/app_sched.c(11): warning: In file included from...../Core/Inc\main.h(30): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal.h(29): warning: In file included from...../Core/Inc\stm32h7xx_hal_conf.h(334): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal_flash.h(707): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h(179): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h(233): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h(866): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+../Core/Src/app_sched.c(39): warning: no previous prototype for function 'TIM6_DAC_IRQHandler' [-Wmissing-prototypes]
+void TIM6_DAC_IRQHandler(void)
+     ^
+../Core/Src/app_sched.c(39): note: declare 'static' if the function is not intended to be used outside of this translation unit
+void TIM6_DAC_IRQHandler(void)
+^
+static 
+4 warnings generated.
+compiling app_sched.c...
+../Core/Src/epath.c(5): warning: In file included from...../Core/Inc\usart.h(29): warning: In file included from...../Core/Inc/main.h(30): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal.h(29): warning: In file included from...../Core/Inc\stm32h7xx_hal_conf.h(334): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal_flash.h(707): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h(179): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h(233): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h(866): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+../Core/Src/epath.c(24): warning: implicit conversion changes signedness: 'int' to 'unsigned int' [-Wsign-conversion]
+                crc = (uint16_t)((crc << 1) ^ 0x1021u);
+                                  ~~~~^~~~  ~
+../Core/Src/epath.c(44): warning: cast from 'const EPATH_Frame_t *' to 'unsigned char *' drops const qualifier [-Wcast-qual]
+    return (HAL_UART_Transmit(&huart3, (uint8_t *)frame, EPATH_FRAME_SIZE, 10) == HAL_OK) ? 1u : 0u;
+                                                  ^
+../Core/Src/epath.c(5): warning: In file included from...../Core/Inc\usart.h(29): warning: In file included from...../Core/Inc\main.h(30): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal.h(29): warning: In file included from...../Core/Inc\stm32h7xx_hal_conf.h(462): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal_uart.h(242): warning: padding struct 'struct __UART_HandleTypeDef' with 2 bytes to align 'FifoMode' [-Wpadded]
+  uint32_t                 FifoMode;                 /*!< Specifies if the FIFO mode is being used.
+                           ^
+../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal_uart.h(263): warning: padding struct 'struct __UART_HandleTypeDef' with 3 bytes to align 'gState' [-Wpadded]
+  __IO HAL_UART_StateTypeDef    gState;              /*!< UART state information related to global Handle management
+                                ^
+../Core/Src/epath.c(5): warning: In file included from...../Core/Inc\usart.h(29): warning: In file included from...../Core/Inc\main.h(30): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal.h(29): warning: In file included from...../Core/Inc\stm32h7xx_hal_conf.h(254): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal_dma.h(146): warning: padding struct 'struct __DMA_HandleTypeDef' with 2 bytes to align 'Parent' [-Wpadded]
+  void                            *Parent;                                                          /*!< Parent object state                           */
+                                   ^
+8 warnings generated.
+compiling epath.c...
+../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_cortex.c(82): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal.h(29): warning: In file included from...../Core/Inc\stm32h7xx_hal_conf.h(334): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal_flash.h(707): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h(179): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h(233): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h(866): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_cortex.c(216): warning: function 'HAL_NVIC_SystemReset' could be declared with attribute 'noreturn' [-Wmissing-noreturn]
+{
+^
+../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_cortex.c(82): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal.h(29): warning: In file included from...../Core/Inc\stm32h7xx_hal_conf.h(298): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal_cortex.h(53): warning: padding struct 'MPU_Region_InitTypeDef' with 2 bytes to align 'BaseAddress' [-Wpadded]
+  uint32_t               BaseAddress;           /*!< Specifies the base address of the region to protect.                           */
+                         ^
+5 warnings generated.
+compiling stm32h7xx_hal_cortex.c...
+../Core/Src/stm32h7xx_hal_msp.c(21): warning: In file included from...../Core/Inc\main.h(30): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal.h(29): warning: In file included from...../Core/Inc\stm32h7xx_hal_conf.h(334): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal_flash.h(707): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h(179): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h(233): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h(866): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+3 warnings generated.
+compiling stm32h7xx_hal_msp.c...
+compiling frame_queue.c...
+../Core/Src/gpio.c(22): warning: In file included from...../Core/Inc\gpio.h(29): warning: In file included from...../Core/Inc/main.h(30): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal.h(29): warning: In file included from...../Core/Inc\stm32h7xx_hal_conf.h(334): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal_flash.h(707): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h(179): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h(233): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h(866): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+3 warnings generated.
+compiling gpio.c...
+../Core/Src/usart.c(21): warning: In file included from...../Core/Inc\usart.h(29): warning: In file included from...../Core/Inc/main.h(30): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal.h(29): warning: In file included from...../Core/Inc\stm32h7xx_hal_conf.h(334): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal_flash.h(707): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h(179): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h(233): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h(866): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+../Core/Src/usart.c(21): warning: In file included from...../Core/Inc\usart.h(29): warning: In file included from...../Core/Inc/main.h(30): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal.h(29): warning: In file included from...../Core/Inc\stm32h7xx_hal_conf.h(462): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal_uart.h(242): warning: padding struct 'struct __UART_HandleTypeDef' with 2 bytes to align 'FifoMode' [-Wpadded]
+  uint32_t                 FifoMode;                 /*!< Specifies if the FIFO mode is being used.
+                           ^
+../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal_uart.h(263): warning: padding struct 'struct __UART_HandleTypeDef' with 3 bytes to align 'gState' [-Wpadded]
+  __IO HAL_UART_StateTypeDef    gState;              /*!< UART state information related to global Handle management
+                                ^
+../Core/Src/usart.c(21): warning: In file included from...../Core/Inc\usart.h(29): warning: In file included from...../Core/Inc/main.h(30): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal.h(29): warning: In file included from...../Core/Inc\stm32h7xx_hal_conf.h(254): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal_dma.h(146): warning: padding struct 'struct __DMA_HandleTypeDef' with 2 bytes to align 'Parent' [-Wpadded]
+  void                            *Parent;                                                          /*!< Parent object state                           */
+                                   ^
+6 warnings generated.
+compiling usart.c...
+../Core/Src/stm32h7xx_it.c(21): warning: In file included from...../Core/Inc\main.h(30): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal.h(29): warning: In file included from...../Core/Inc\stm32h7xx_hal_conf.h(334): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal_flash.h(707): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h(179): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h(233): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h(866): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+../Core/Src/stm32h7xx_it.c(71): warning: function 'NMI_Handler' could be declared with attribute 'noreturn' [-Wmissing-noreturn]
+{
+^
+../Core/Src/stm32h7xx_it.c(86): warning: function 'HardFault_Handler' could be declared with attribute 'noreturn' [-Wmissing-noreturn]
+{
+^
+../Core/Src/stm32h7xx_it.c(101): warning: function 'MemManage_Handler' could be declared with attribute 'noreturn' [-Wmissing-noreturn]
+{
+^
+../Core/Src/stm32h7xx_it.c(116): warning: function 'BusFault_Handler' could be declared with attribute 'noreturn' [-Wmissing-noreturn]
+{
+^
+../Core/Src/stm32h7xx_it.c(131): warning: function 'UsageFault_Handler' could be declared with attribute 'noreturn' [-Wmissing-noreturn]
+{
+^
+../Core/Src/stm32h7xx_it.c(21): warning: In file included from...../Core/Inc/main.h(30): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal.h(29): warning: In file included from...../Core/Inc\stm32h7xx_hal_conf.h(462): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal_uart.h(242): warning: padding struct 'struct __UART_HandleTypeDef' with 2 bytes to align 'FifoMode' [-Wpadded]
+  uint32_t                 FifoMode;                 /*!< Specifies if the FIFO mode is being used.
+                           ^
+../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal_uart.h(263): warning: padding struct 'struct __UART_HandleTypeDef' with 3 bytes to align 'gState' [-Wpadded]
+  __IO HAL_UART_StateTypeDef    gState;              /*!< UART state information related to global Handle management
+                                ^
+../Core/Src/stm32h7xx_it.c(21): warning: In file included from...../Core/Inc/main.h(30): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal.h(29): warning: In file included from...../Core/Inc\stm32h7xx_hal_conf.h(254): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal_dma.h(146): warning: padding struct 'struct __DMA_HandleTypeDef' with 2 bytes to align 'Parent' [-Wpadded]
+  void                            *Parent;                                                          /*!< Parent object state                           */
+                                   ^
+11 warnings generated.
+compiling stm32h7xx_it.c...
+../Core/Src/main.c(20): warning: In file included from...../Core/Inc\main.h(30): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal.h(29): warning: In file included from...../Core/Inc\stm32h7xx_hal_conf.h(334): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal_flash.h(707): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h(179): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h(233): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h(866): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+../Core/Src/main.c(20): warning: In file included from...../Core/Inc/main.h(30): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal.h(29): warning: In file included from...../Core/Inc\stm32h7xx_hal_conf.h(462): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal_uart.h(242): warning: padding struct 'struct __UART_HandleTypeDef' with 2 bytes to align 'FifoMode' [-Wpadded]
+  uint32_t                 FifoMode;                 /*!< Specifies if the FIFO mode is being used.
+                           ^
+../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal_uart.h(263): warning: padding struct 'struct __UART_HandleTypeDef' with 3 bytes to align 'gState' [-Wpadded]
+  __IO HAL_UART_StateTypeDef    gState;              /*!< UART state information related to global Handle management
+                                ^
+../Core/Src/main.c(20): warning: In file included from...../Core/Inc/main.h(30): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal.h(29): warning: In file included from...../Core/Inc\stm32h7xx_hal_conf.h(254): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal_dma.h(146): warning: padding struct 'struct __DMA_HandleTypeDef' with 2 bytes to align 'Parent' [-Wpadded]
+  void                            *Parent;                                                          /*!< Parent object state                           */
+                                   ^
+../Core/Src/main.c(20): warning: In file included from...../Core/Inc/main.h(30): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal.h(29): warning: In file included from...../Core/Inc\stm32h7xx_hal_conf.h(446): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal_spi.h(201): warning: padding struct 'struct __SPI_HandleTypeDef' with 2 bytes to align 'ErrorCode' [-Wpadded]
+  __IO uint32_t              ErrorCode;                    /*!< SPI Error code                           */
+                             ^
+../Core/Src/main.c(20): warning: In file included from...../Core/Inc/main.h(30): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal.h(29): warning: In file included from...../Core/Inc\stm32h7xx_hal_conf.h(298): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal_cortex.h(53): warning: padding struct 'MPU_Region_InitTypeDef' with 2 bytes to align 'BaseAddress' [-Wpadded]
+  uint32_t               BaseAddress;           /*!< Specifies the base address of the region to protect.                           */
+                         ^
+../Core/Src/main.c(281): warning: function 'Error_Handler' could be declared with attribute 'noreturn' [-Wmissing-noreturn]
+{
+^
+9 warnings generated.
+compiling main.c...
+../Core/Src/w25n01g.c(12): warning: In file included from...../Core/Inc\main.h(30): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal.h(29): warning: In file included from...../Core/Inc\stm32h7xx_hal_conf.h(334): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal_flash.h(707): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h(179): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h(233): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h(866): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+../Core/Src/w25n01g.c(39): warning: cast from 'const unsigned char *' to 'unsigned char *' drops const qualifier [-Wcast-qual]
+    (void)HAL_SPI_Transmit(&hspi3, (uint8_t *)buf, len, SPI_TMO_MS);
+                                              ^
+../Core/Src/w25n01g.c(203): warning: result of comparison of constant 65536 with expression of type 'uint16_t' (aka 'unsigned short') is always false [-Wtautological-constant-out-of-range-compare]
+    if ((page >= W25N_TOTAL_PAGES) || (len > W25N_PAGE_SIZE) || (spare_len > W25N_SPARE_SIZE))
+         ~~~~ ^  ~~~~~~~~~~~~~~~~
+../Core/Src/w25n01g.c(252): warning: result of comparison of constant 65536 with expression of type 'uint16_t' (aka 'unsigned short') is always false [-Wtautological-constant-out-of-range-compare]
+    if ((page >= W25N_TOTAL_PAGES) || (len > W25N_PAGE_SIZE))
+         ~~~~ ^  ~~~~~~~~~~~~~~~~
+../Core/Src/w25n01g.c(269): warning: result of comparison of constant 65536 with expression of type 'uint16_t' (aka 'unsigned short') is always false [-Wtautological-constant-out-of-range-compare]
+    if ((page >= W25N_TOTAL_PAGES) || (len > W25N_SPARE_SIZE))
+         ~~~~ ^  ~~~~~~~~~~~~~~~~
+../Core/Src/w25n01g.c(12): warning: In file included from...../Core/Inc/main.h(30): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal.h(29): warning: In file included from...../Core/Inc\stm32h7xx_hal_conf.h(446): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal_spi.h(201): warning: padding struct 'struct __SPI_HandleTypeDef' with 2 bytes to align 'ErrorCode' [-Wpadded]
+  __IO uint32_t              ErrorCode;                    /*!< SPI Error code                           */
+                             ^
+../Core/Src/w25n01g.c(12): warning: In file included from...../Core/Inc/main.h(30): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal.h(29): warning: In file included from...../Core/Inc\stm32h7xx_hal_conf.h(254): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal_dma.h(146): warning: padding struct 'struct __DMA_HandleTypeDef' with 2 bytes to align 'Parent' [-Wpadded]
+  void                            *Parent;                                                          /*!< Parent object state                           */
+                                   ^
+9 warnings generated.
+compiling w25n01g.c...
+../Core/Src/imu_app.c(14): warning: In file included from...../Core/Inc\main.h(30): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal.h(29): warning: In file included from...../Core/Inc\stm32h7xx_hal_conf.h(334): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal_flash.h(707): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h(179): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h(233): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h(866): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+../Core/Src/imu_app.c(6): warning: In file included from...../Core/Inc\imu_app.h(13): warning: padding struct 'IMU_AppInfo_t' with 2 bytes to align 'frames_sent' [-Wpadded]
+    uint32_t frames_sent;  /* 宸插彂鍑虹殑 ePath 甯ф暟 */
+             ^
+../Core/Src/imu_app.c(13): warning: In file included from...../Core/Inc\log_store.h(28): warning: padding struct 'LogInfo_t' with 2 bytes to align 'frames' [-Wpadded]
+    uint32_t frames;         /* 鏈涓婄數鍐欏叆甯ф暟 */
+             ^
+5 warnings generated.
+compiling imu_app.c...
+../Core/Src/ads1220.c(10): warning: In file included from...../Core/Inc\main.h(30): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal.h(29): warning: In file included from...../Core/Inc\stm32h7xx_hal_conf.h(334): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal_flash.h(707): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h(179): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h(233): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h(866): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+../Core/Src/ads1220.c(82): warning: implicit conversion changes signedness: 'int' to 'unsigned int' [-Wsign-conversion]
+    uint8_t cmd = (uint8_t)(CMD_WREG | (start << 2) | (uint8_t)(n - 1u));
+                                     ~  ~~~~~~^~~~
+../Core/Src/ads1220.c(85): warning: cast from 'const unsigned char *' to 'unsigned char *' drops const qualifier [-Wcast-qual]
+    (void)HAL_SPI_Transmit(&hspi4, (uint8_t *)data, n, SPI_TMO_MS);
+                                              ^
+../Core/Src/ads1220.c(91): warning: implicit conversion changes signedness: 'int' to 'unsigned int' [-Wsign-conversion]
+    uint8_t cmd = (uint8_t)(CMD_RREG | (start << 2) | (uint8_t)(n - 1u));
+                                     ~  ~~~~~~^~~~
+../Core/Src/ads1220.c(10): warning: In file included from...../Core/Inc/main.h(30): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal.h(29): warning: In file included from...../Core/Inc\stm32h7xx_hal_conf.h(446): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal_spi.h(201): warning: padding struct 'struct __SPI_HandleTypeDef' with 2 bytes to align 'ErrorCode' [-Wpadded]
+  __IO uint32_t              ErrorCode;                    /*!< SPI Error code                           */
+                             ^
+../Core/Src/ads1220.c(10): warning: In file included from...../Core/Inc/main.h(30): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal.h(29): warning: In file included from...../Core/Inc\stm32h7xx_hal_conf.h(254): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal_dma.h(146): warning: padding struct 'struct __DMA_HandleTypeDef' with 2 bytes to align 'Parent' [-Wpadded]
+  void                            *Parent;                                                          /*!< Parent object state                           */
+                                   ^
+../Core/Src/ads1220.c(242): warning: no previous prototype for function 'EXTI2_IRQHandler' [-Wmissing-prototypes]
+void EXTI2_IRQHandler(void)
+     ^
+../Core/Src/ads1220.c(242): note: declare 'static' if the function is not intended to be used outside of this translation unit
+void EXTI2_IRQHandler(void)
+^
+static 
+9 warnings generated.
+compiling ads1220.c...
+../Core/Src/bmi088.c(6): warning: In file included from...../Core/Inc\main.h(30): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal.h(29): warning: In file included from...../Core/Inc\stm32h7xx_hal_conf.h(334): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal_flash.h(707): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h(179): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h(233): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h(866): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+../Core/Src/bmi088.c(6): warning: In file included from...../Core/Inc/main.h(30): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal.h(29): warning: In file included from...../Core/Inc\stm32h7xx_hal_conf.h(446): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal_spi.h(201): warning: padding struct 'struct __SPI_HandleTypeDef' with 2 bytes to align 'ErrorCode' [-Wpadded]
+  __IO uint32_t              ErrorCode;                    /*!< SPI Error code                           */
+                             ^
+../Core/Src/bmi088.c(6): warning: In file included from...../Core/Inc/main.h(30): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal.h(29): warning: In file included from...../Core/Inc\stm32h7xx_hal_conf.h(254): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal_dma.h(146): warning: padding struct 'struct __DMA_HandleTypeDef' with 2 bytes to align 'Parent' [-Wpadded]
+  void                            *Parent;                                                          /*!< Parent object state                           */
+                                   ^
+5 warnings generated.
+compiling bmi088.c...
+../Core/Src/log_store.c(6): warning: In file included from...../Core/Inc\usart.h(29): warning: In file included from...../Core/Inc/main.h(30): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal.h(29): warning: In file included from...../Core/Inc\stm32h7xx_hal_conf.h(334): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal_flash.h(707): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h(179): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h(233): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h(866): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+../Core/Src/log_store.c(4): warning: In file included from...../Core/Inc\log_store.h(28): warning: padding struct 'LogInfo_t' with 2 bytes to align 'frames' [-Wpadded]
+    uint32_t frames;         /* 鏈涓婄數鍐欏叆甯ф暟 */
+             ^
+../Core/Src/log_store.c(160): warning: result of comparison of constant 65536 with expression of type 'uint16_t' (aka 'unsigned short') is always false [-Wtautological-constant-out-of-range-compare]
+    if (s_info.page >= W25N_TOTAL_PAGES)
+        ~~~~~~~~~~~ ^  ~~~~~~~~~~~~~~~~
+../Core/Src/log_store.c(346): warning: result of comparison of constant 65536 with expression of type 'uint16_t' (aka 'unsigned short') is always false [-Wtautological-constant-out-of-range-compare]
+        if (s_dump_page >= W25N_TOTAL_PAGES)
+            ~~~~~~~~~~~ ^  ~~~~~~~~~~~~~~~~
+6 warnings generated.
+compiling log_store.c...
+../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_flash.c(87): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal.h(29): warning: In file included from...../Core/Inc\stm32h7xx_hal_conf.h(334): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal_flash.h(707): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h(179): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h(233): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h(866): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_flash.c(87): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal.h(29): warning: In file included from...../Core/Inc\stm32h7xx_hal_conf.h(334): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal_flash.h(65): warning: padding struct 'FLASH_ProcessTypeDef' with 3 bytes to align 'NbSectorsToErase' [-Wpadded]
+  __IO uint32_t               NbSectorsToErase;   /*!< Internal variable to save the remaining sectors to erase in IT context        */
+                              ^
+../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal_flash.h(75): warning: padding struct 'FLASH_ProcessTypeDef' with 3 bytes to align 'ErrorCode' [-Wpadded]
+  __IO uint32_t               ErrorCode;          /*!< FLASH error code                                                              */
+                              ^
+../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_flash.c(668): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_flash.c(744): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+7 warnings generated.
+compiling stm32h7xx_hal_flash.c...
+../Core/Src/sd_spi.c(8): warning: In file included from...../Core/Inc\main.h(30): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal.h(29): warning: In file included from...../Core/Inc\stm32h7xx_hal_conf.h(334): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal_flash.h(707): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h(179): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h(233): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h(866): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+../Core/Src/sd_spi.c(53): warning: implicit conversion changes signedness: 'int' to 'unsigned int' [-Wsign-conversion]
+        r = (uint8_t)((r << 1) | ((GPIOA->IDR & s_miso) != 0u ? 1u : 0u));
+                       ~~^~~~  ~
+../Core/Src/sd_spi.c(417): warning: implicit conversion changes signedness: 'int' to 'unsigned int' [-Wsign-conversion]
+                crc = (uint16_t)((crc << 1) ^ 0x1021u);
+                                  ~~~~^~~~  ~
+5 warnings generated.
+compiling sd_spi.c...
+../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_hsem.c(88): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal.h(29): warning: In file included from...../Core/Inc\stm32h7xx_hal_conf.h(334): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal_flash.h(707): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h(179): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h(233): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h(866): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_hsem.c(165): warning: 'USE_MULTI_CORE_SHARED_CODE' is not defined, evaluates to 0 [-Wundef]
+#if  USE_MULTI_CORE_SHARED_CODE != 0U
+     ^
+../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_hsem.c(201): warning: 'USE_MULTI_CORE_SHARED_CODE' is not defined, evaluates to 0 [-Wundef]
+#if  USE_MULTI_CORE_SHARED_CODE != 0U
+     ^
+../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_hsem.c(244): warning: 'USE_MULTI_CORE_SHARED_CODE' is not defined, evaluates to 0 [-Wundef]
+#if  USE_MULTI_CORE_SHARED_CODE != 0U
+     ^
+../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_hsem.c(331): warning: 'USE_MULTI_CORE_SHARED_CODE' is not defined, evaluates to 0 [-Wundef]
+#if  USE_MULTI_CORE_SHARED_CODE != 0U
+     ^
+../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_hsem.c(355): warning: 'USE_MULTI_CORE_SHARED_CODE' is not defined, evaluates to 0 [-Wundef]
+#if  USE_MULTI_CORE_SHARED_CODE != 0U
+     ^
+../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_hsem.c(379): warning: 'USE_MULTI_CORE_SHARED_CODE' is not defined, evaluates to 0 [-Wundef]
+#if  USE_MULTI_CORE_SHARED_CODE != 0U
+     ^
+9 warnings generated.
+compiling stm32h7xx_hal_hsem.c...
+../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_rcc.c(67): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal.h(29): warning: In file included from...../Core/Inc\stm32h7xx_hal_conf.h(334): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal_flash.h(707): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h(179): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h(233): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h(866): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_rcc.c(670): warning: empty expression statement has no effect; remove unnecessary ';' to silence this warning [-Wextra-semi-stmt]
+      __HAL_RCC_HSI48_ENABLE();
+                              ^
+../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_rcc.c(687): warning: empty expression statement has no effect; remove unnecessary ';' to silence this warning [-Wextra-semi-stmt]
+      __HAL_RCC_HSI48_DISABLE();
+                               ^
+5 warnings generated.
+compiling stm32h7xx_hal_rcc.c...
+../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_gpio.c(107): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal.h(29): warning: In file included from...../Core/Inc\stm32h7xx_hal_conf.h(334): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal_flash.h(707): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h(179): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h(233): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h(866): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+3 warnings generated.
+compiling stm32h7xx_hal_gpio.c...
+../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_flash_ex.c(85): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal.h(29): warning: In file included from...../Core/Inc\stm32h7xx_hal_conf.h(334): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal_flash.h(707): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h(179): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h(233): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h(866): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_flash_ex.c(85): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal.h(29): warning: In file included from...../Core/Inc\stm32h7xx_hal_conf.h(334): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal_flash.h(65): warning: padding struct 'FLASH_ProcessTypeDef' with 3 bytes to align 'NbSectorsToErase' [-Wpadded]
+  __IO uint32_t               NbSectorsToErase;   /*!< Internal variable to save the remaining sectors to erase in IT context        */
+                              ^
+../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal_flash.h(75): warning: padding struct 'FLASH_ProcessTypeDef' with 3 bytes to align 'ErrorCode' [-Wpadded]
+  __IO uint32_t               ErrorCode;          /*!< FLASH error code                                                              */
+                              ^
+../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_flash_ex.c(845): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+6 warnings generated.
+compiling stm32h7xx_hal_flash_ex.c...
+../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_dma_ex.c(51): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal.h(29): warning: In file included from...../Core/Inc\stm32h7xx_hal_conf.h(334): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal_flash.h(707): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h(179): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h(233): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h(866): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_dma_ex.c(51): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal.h(29): warning: In file included from...../Core/Inc\stm32h7xx_hal_conf.h(254): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal_dma.h(146): warning: padding struct 'struct __DMA_HandleTypeDef' with 2 bytes to align 'Parent' [-Wpadded]
+  void                            *Parent;                                                          /*!< Parent object state                           */
+                                   ^
+../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_dma_ex.c(51): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal.h(29): warning: In file included from...../Core/Inc\stm32h7xx_hal_conf.h(254): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal_dma.h(1174): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_dma_ex.h(72): warning: padding struct 'HAL_DMA_MuxSyncConfigTypeDef' with 2 bytes to align 'RequestNumber' [-Wpadded]
+  uint32_t RequestNumber; /*!< Specifies the number of DMA request that will be authorized after a sync event.
+           ^
+5 warnings generated.
+compiling stm32h7xx_hal_dma_ex.c...
+../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_rcc_ex.c(23): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal.h(29): warning: In file included from...../Core/Inc\stm32h7xx_hal_conf.h(334): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal_flash.h(707): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h(179): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h(233): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h(866): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+3 warnings generated.
+compiling stm32h7xx_hal_rcc_ex.c...
+../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_pwr.c(146): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal.h(29): warning: In file included from...../Core/Inc\stm32h7xx_hal_conf.h(334): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal_flash.h(707): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h(179): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h(233): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h(866): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+3 warnings generated.
+compiling stm32h7xx_hal_pwr.c...
+../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_dma.c(95): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal.h(29): warning: In file included from...../Core/Inc\stm32h7xx_hal_conf.h(334): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal_flash.h(707): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h(179): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h(233): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h(866): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_dma.c(350): warning: cast from function call of type 'uint32_t' (aka 'unsigned int') to non-matching type 'DMA_Base_Registers *' [-Wbad-function-cast]
+    regs_dma = (DMA_Base_Registers *)DMA_CalcBaseAndBitshift(hdma);
+                                     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_dma.c(395): warning: cast from function call of type 'uint32_t' (aka 'unsigned int') to non-matching type 'BDMA_Base_Registers *' [-Wbad-function-cast]
+    regs_bdma = (BDMA_Base_Registers *)DMA_CalcBaseAndBitshift(hdma);
+                                       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_dma.c(95): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal.h(29): warning: In file included from...../Core/Inc\stm32h7xx_hal_conf.h(254): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal_dma.h(146): warning: padding struct 'struct __DMA_HandleTypeDef' with 2 bytes to align 'Parent' [-Wpadded]
+  void                            *Parent;                                                          /*!< Parent object state                           */
+                                   ^
+../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_dma.c(500): warning: cast from function call of type 'uint32_t' (aka 'unsigned int') to non-matching type 'DMA_Base_Registers *' [-Wbad-function-cast]
+    regs_dma = (DMA_Base_Registers *)DMA_CalcBaseAndBitshift(hdma);
+                                     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_dma.c(523): warning: cast from function call of type 'uint32_t' (aka 'unsigned int') to non-matching type 'BDMA_Base_Registers *' [-Wbad-function-cast]
+    regs_bdma = (BDMA_Base_Registers *)DMA_CalcBaseAndBitshift(hdma);
+                                       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_dma.c(1591): warning: enumeration value 'HAL_DMA_XFER_ALL_CB_ID' not explicitly handled in switch [-Wswitch-enum]
+    switch (CallbackID)
+            ^
+../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_dma.c(1692): warning: default label in switch which covers all enumeration values [-Wcovered-switch-default]
+    default:
+    ^
+10 warnings generated.
+compiling stm32h7xx_hal_dma.c...
+../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_mdma.c(150): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal.h(29): warning: In file included from...../Core/Inc\stm32h7xx_hal_conf.h(334): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal_flash.h(707): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h(179): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h(233): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h(866): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_mdma.c(150): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal.h(29): warning: In file included from...../Core/Inc\stm32h7xx_hal_conf.h(258): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal_mdma.h(212): warning: padding struct 'struct __MDMA_HandleTypeDef' with 2 bytes to align 'Parent' [-Wpadded]
+  void                  *Parent;                                                               /*!< Parent object state                    */
+                         ^
+../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_mdma.c(424): warning: enumeration value 'HAL_MDMA_XFER_ALL_CB_ID' not explicitly handled in switch [-Wswitch-enum]
+    switch (CallbackID)
+            ^
+../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_mdma.c(524): warning: default label in switch which covers all enumeration values [-Wcovered-switch-default]
+    default:
+    ^
+6 warnings generated.
+compiling stm32h7xx_hal_mdma.c...
+../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal.c(36): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal.h(29): warning: In file included from...../Core/Inc\stm32h7xx_hal_conf.h(334): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal_flash.h(707): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h(179): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h(233): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h(866): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+3 warnings generated.
+compiling stm32h7xx_hal.c...
+../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_pwr_ex.c(153): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal.h(29): warning: In file included from...../Core/Inc\stm32h7xx_hal_conf.h(334): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal_flash.h(707): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h(179): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h(233): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h(866): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+3 warnings generated.
+compiling stm32h7xx_hal_pwr_ex.c...
+../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_i2c_ex.c(51): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal.h(29): warning: In file included from...../Core/Inc\stm32h7xx_hal_conf.h(334): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal_flash.h(707): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h(179): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h(233): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h(866): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_i2c_ex.c(51): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal.h(29): warning: In file included from...../Core/Inc\stm32h7xx_hal_conf.h(366): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal_i2c.h(215): warning: padding struct 'struct __I2C_HandleTypeDef' with 1 byte to align 'ErrorCode' [-Wpadded]
+  __IO uint32_t              ErrorCode;      /*!< I2C Error code                            */
+                             ^
+../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_i2c_ex.c(51): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal.h(29): warning: In file included from...../Core/Inc\stm32h7xx_hal_conf.h(254): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal_dma.h(146): warning: padding struct 'struct __DMA_HandleTypeDef' with 2 bytes to align 'Parent' [-Wpadded]
+  void                            *Parent;                                                          /*!< Parent object state                           */
+                                   ^
+5 warnings generated.
+compiling stm32h7xx_hal_i2c_ex.c...
+../Middlewares/FatFs/src/ff.c(618): warning: implicit conversion loses integer precision: 'int' to 'WORD' (aka 'unsigned short') [-Wimplicit-int-conversion]
+        rv = rv << 8 | ptr[0];
+           ~ ~~~~~~~~^~~~~~~~
+../Middlewares/FatFs/src/ff.c(1023): warning: implicit conversion changes signedness: 'int' to 'unsigned int' [-Wsign-conversion]
+                        wc |= fs->win[bc % SS(fs)] << 8;
+                           ~~ ~~~~~~~~~~~~~~~~~~~~~^~~~
+../Middlewares/FatFs/src/ff.c(1098): warning: implicit conversion loses integer precision: 'int' to 'BYTE' (aka 'unsigned char') [-Wimplicit-int-conversion]
+                        *p = (clst & 1) ? ((*p & 0x0F) | ((BYTE)val << 4)) : (BYTE)val;
+                           ~               ~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~
+../Middlewares/FatFs/src/ff.c(21): warning: In file included from...../Middlewares/FatFs/src/ff.h(91): warning: padding struct 'FATFS' with 1 byte to align 'id' [-Wpadded]
+        WORD    id;                             /* File system mount ID */
+                ^
+../Middlewares/FatFs/src/ff.h(159): warning: padding struct 'FIL' with 2 bytes to align 'fptr' [-Wpadded]
+        FSIZE_t fptr;                   /* File read/write pointer (Zeroed on file open) */
+                ^
+../Middlewares/FatFs/src/ff.c(3550): warning: empty expression statement has no effect; remove unnecessary ';' to silence this warning [-Wextra-semi-stmt]
+                                if (clst < 2) ABORT(fs, FR_INT_ERR);
+                                                                   ^
+../Middlewares/FatFs/src/ff.c(3551): warning: empty expression statement has no effect; remove unnecessary ';' to silence this warning [-Wextra-semi-stmt]
+                                if (clst == 0xFFFFFFFF) ABORT(fs, FR_DISK_ERR);
+                                                                              ^
+../Middlewares/FatFs/src/ff.c(3555): warning: empty expression statement has no effect; remove unnecessary ';' to silence this warning [-Wextra-semi-stmt]
+                        if (!sect) ABORT(fs, FR_INT_ERR);
+                                                        ^
+../Middlewares/FatFs/src/ff.c(3562): warning: empty expression statement has no effect; remove unnecessary ';' to silence this warning [-Wextra-semi-stmt]
+                                if (disk_read(fs->drv, rbuff, sect, cc) != RES_OK) ABORT(fs, FR_DISK_ERR);
+                                                                                                         ^
+../Middlewares/FatFs/src/ff.c(3581): warning: empty expression statement has no effect; remove unnecessary ';' to silence this warning [-Wextra-semi-stmt]
+                                        if (disk_write(fs->drv, fp->buf, fp->sect, 1) != RES_OK) ABORT(fs, FR_DISK_ERR);
+                                                                                                                       ^
+../Middlewares/FatFs/src/ff.c(3585): warning: empty expression statement has no effect; remove unnecessary ';' to silence this warning [-Wextra-semi-stmt]
+                                if (disk_read(fs->drv, fp->buf, sect, 1) != RES_OK)     ABORT(fs, FR_DISK_ERR); /* Fill sector cache */
+                                                                                                              ^
+../Middlewares/FatFs/src/ff.c(3656): warning: empty expression statement has no effect; remove unnecessary ';' to silence this warning [-Wextra-semi-stmt]
+                                if (clst == 1) ABORT(fs, FR_INT_ERR);
+                                                                    ^
+../Middlewares/FatFs/src/ff.c(3657): warning: empty expression statement has no effect; remove unnecessary ';' to silence this warning [-Wextra-semi-stmt]
+                                if (clst == 0xFFFFFFFF) ABORT(fs, FR_DISK_ERR);
+                                                                              ^
+../Middlewares/FatFs/src/ff.c(3665): warning: empty expression statement has no effect; remove unnecessary ';' to silence this warning [-Wextra-semi-stmt]
+                                if (disk_write(fs->drv, fp->buf, fp->sect, 1) != RES_OK) ABORT(fs, FR_DISK_ERR);
+                                                                                                               ^
+../Middlewares/FatFs/src/ff.c(3670): warning: empty expression statement has no effect; remove unnecessary ';' to silence this warning [-Wextra-semi-stmt]
+                        if (!sect) ABORT(fs, FR_INT_ERR);
+                                                        ^
+../Middlewares/FatFs/src/ff.c(3677): warning: empty expression statement has no effect; remove unnecessary ';' to silence this warning [-Wextra-semi-stmt]
+                                if (disk_write(fs->drv, wbuff, sect, cc) != RES_OK) ABORT(fs, FR_DISK_ERR);
+                                                                                                          ^
+../Middlewares/FatFs/src/ff.c(3703): warning: empty expression statement has no effect; remove unnecessary ';' to silence this warning [-Wextra-semi-stmt]
+                                        ABORT(fs, FR_DISK_ERR);
+                                                              ^
+../Middlewares/FatFs/src/ff.c(4097): warning: empty expression statement has no effect; remove unnecessary ';' to silence this warning [-Wextra-semi-stmt]
+                                        if (clst == 1) ABORT(fs, FR_INT_ERR);
+                                                                            ^
+../Middlewares/FatFs/src/ff.c(4098): warning: empty expression statement has no effect; remove unnecessary ';' to silence this warning [-Wextra-semi-stmt]
+                                        if (clst == 0xFFFFFFFF) ABORT(fs, FR_DISK_ERR);
+                                                                                      ^
+../Middlewares/FatFs/src/ff.c(4122): warning: empty expression statement has no effect; remove unnecessary ';' to silence this warning [-Wextra-semi-stmt]
+                                        if (clst == 0xFFFFFFFF) ABORT(fs, FR_DISK_ERR);
+                                                                                      ^
+../Middlewares/FatFs/src/ff.c(4123): warning: empty expression statement has no effect; remove unnecessary ';' to silence this warning [-Wextra-semi-stmt]
+                                        if (clst <= 1 || clst >= fs->n_fatent) ABORT(fs, FR_INT_ERR);
+                                                                                                    ^
+../Middlewares/FatFs/src/ff.c(4129): warning: empty expression statement has no effect; remove unnecessary ';' to silence this warning [-Wextra-semi-stmt]
+                                        if (!nsect) ABORT(fs, FR_INT_ERR);
+                                                                         ^
+../Middlewares/FatFs/src/ff.c(4142): warning: empty expression statement has no effect; remove unnecessary ';' to silence this warning [-Wextra-semi-stmt]
+                                if (disk_write(fs->drv, fp->buf, fp->sect, 1) != RES_OK) ABORT(fs, FR_DISK_ERR);
+                                                                                                               ^
+../Middlewares/FatFs/src/ff.c(4146): warning: empty expression statement has no effect; remove unnecessary ';' to silence this warning [-Wextra-semi-stmt]
+                        if (disk_read(fs->drv, fp->buf, nsect, 1) != RES_OK) ABORT(fs, FR_DISK_ERR);    /* Fill sector cache */
+                                                                                                   ^
+../Middlewares/FatFs/src/ff.c(21): warning: In file included from...../Middlewares/FatFs/src/ff.h(197): warning: padding size of 'FILINFO' with 2 bytes to alignment boundary [-Wpadded]
+typedef struct {
+        ^
+../Middlewares/FatFs/src/ff.c(4512): warning: empty expression statement has no effect; remove unnecessary ';' to silence this warning [-Wextra-semi-stmt]
+                if (res != FR_OK) ABORT(fs, res);
+                                                ^
+26 warnings generated.
+compiling ff.c...
+../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_exti.c(120): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal.h(29): warning: In file included from...../Core/Inc\stm32h7xx_hal_conf.h(334): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal_flash.h(707): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h(179): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h(233): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h(866): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_exti.c(628): warning: default label in switch which covers all enumeration values [-Wcovered-switch-default]
+    default:
+    ^
+4 warnings generated.
+compiling stm32h7xx_hal_exti.c...
+../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_tim.c(187): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal.h(29): warning: In file included from...../Core/Inc\stm32h7xx_hal_conf.h(334): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal_flash.h(707): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h(179): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h(233): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h(866): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+3 warnings generated.
+compiling stm32h7xx_hal_tim.c...
+../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_tim_ex.c(82): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal.h(29): warning: In file included from...../Core/Inc\stm32h7xx_hal_conf.h(334): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal_flash.h(707): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h(179): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h(233): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h(866): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+3 warnings generated.
+compiling stm32h7xx_hal_tim_ex.c...
+../Core/Src/system_stm32h7xx.c(52): warning: In file included from...../Drivers/CMSIS/Device/ST/STM32H7xx/Include\stm32h7xx.h(283): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal.h(29): warning: In file included from...../Core/Inc\stm32h7xx_hal_conf.h(334): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal_flash.h(707): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h(179): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h(233): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h(866): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+3 warnings generated.
+compiling system_stm32h7xx.c...
+../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_spi_ex.c(25): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal.h(29): warning: In file included from...../Core/Inc\stm32h7xx_hal_conf.h(334): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal_flash.h(707): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h(179): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h(233): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h(866): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_spi_ex.c(25): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal.h(29): warning: In file included from...../Core/Inc\stm32h7xx_hal_conf.h(446): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal_spi.h(201): warning: padding struct 'struct __SPI_HandleTypeDef' with 2 bytes to align 'ErrorCode' [-Wpadded]
+  __IO uint32_t              ErrorCode;                    /*!< SPI Error code                           */
+                             ^
+../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_spi_ex.c(25): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal.h(29): warning: In file included from...../Core/Inc\stm32h7xx_hal_conf.h(254): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal_dma.h(146): warning: padding struct 'struct __DMA_HandleTypeDef' with 2 bytes to align 'Parent' [-Wpadded]
+  void                            *Parent;                                                          /*!< Parent object state                           */
+                                   ^
+5 warnings generated.
+compiling stm32h7xx_hal_spi_ex.c...
+../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_uart_ex.c(44): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal.h(29): warning: In file included from...../Core/Inc\stm32h7xx_hal_conf.h(334): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal_flash.h(707): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h(179): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h(233): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h(866): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_uart_ex.c(44): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal.h(29): warning: In file included from...../Core/Inc\stm32h7xx_hal_conf.h(462): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal_uart.h(242): warning: padding struct 'struct __UART_HandleTypeDef' with 2 bytes to align 'FifoMode' [-Wpadded]
+  uint32_t                 FifoMode;                 /*!< Specifies if the FIFO mode is being used.
+                           ^
+../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal_uart.h(263): warning: padding struct 'struct __UART_HandleTypeDef' with 3 bytes to align 'gState' [-Wpadded]
+  __IO HAL_UART_StateTypeDef    gState;              /*!< UART state information related to global Handle management
+                                ^
+../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_uart_ex.c(44): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal.h(29): warning: In file included from...../Core/Inc\stm32h7xx_hal_conf.h(254): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal_dma.h(146): warning: padding struct 'struct __DMA_HandleTypeDef' with 2 bytes to align 'Parent' [-Wpadded]
+  void                            *Parent;                                                          /*!< Parent object state                           */
+                                   ^
+../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_uart_ex.c(44): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal.h(29): warning: In file included from...../Core/Inc\stm32h7xx_hal_conf.h(462): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal_uart.h(1595): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_uart_ex.h(46): warning: padding size of 'UART_WakeUpTypeDef' with 1 byte to alignment boundary [-Wpadded]
+typedef struct
+        ^
+../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_uart_ex.c(746): warning: cast from 'uint8_t *' (aka 'unsigned char *') to 'uint16_t *' (aka 'unsigned short *') increases required alignment from 1 to 2 [-Wcast-align]
+      pdata16bits = (uint16_t *) pData;
+                    ^~~~~~~~~~~~~~~~~~
+8 warnings generated.
+compiling stm32h7xx_hal_uart_ex.c...
+../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_spi.c(136): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal.h(29): warning: In file included from...../Core/Inc\stm32h7xx_hal_conf.h(334): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal_flash.h(707): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h(179): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h(233): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h(866): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_spi.c(136): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal.h(29): warning: In file included from...../Core/Inc\stm32h7xx_hal_conf.h(446): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal_spi.h(201): warning: padding struct 'struct __SPI_HandleTypeDef' with 2 bytes to align 'ErrorCode' [-Wpadded]
+  __IO uint32_t              ErrorCode;                    /*!< SPI Error code                           */
+                             ^
+../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_spi.c(136): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal.h(29): warning: In file included from...../Core/Inc\stm32h7xx_hal_conf.h(254): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal_dma.h(146): warning: padding struct 'struct __DMA_HandleTypeDef' with 2 bytes to align 'Parent' [-Wpadded]
+  void                            *Parent;                                                          /*!< Parent object state                           */
+                                   ^
+../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_spi.c(896): warning: cast from 'const uint8_t *' (aka 'const unsigned char *') to 'const uint32_t *' (aka 'const unsigned int *') increases required alignment from 1 to 4 [-Wcast-align]
+        *((__IO uint32_t *)&hspi->Instance->TXDR) = *((const uint32_t *)hspi->pTxBuffPtr);
+                                                      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_spi.c(930): warning: cast from 'const uint8_t *' (aka 'const unsigned char *') to 'const uint32_t *' (aka 'const unsigned int *') increases required alignment from 1 to 4 [-Wcast-align]
+          *((__IO uint32_t *)&hspi->Instance->TXDR) = *((const uint32_t *)hspi->pTxBuffPtr);
+                                                        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_spi.c(937): warning: cast from 'const uint8_t *' (aka 'const unsigned char *') to 'const uint16_t *' (aka 'const unsigned short *') increases required alignment from 1 to 2 [-Wcast-align]
+          *ptxdr_16bits = *((const uint16_t *)hspi->pTxBuffPtr);
+                            ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_spi.c(974): warning: cast from 'const uint8_t *' (aka 'const unsigned char *') to 'const uint32_t *' (aka 'const unsigned int *') increases required alignment from 1 to 4 [-Wcast-align]
+          *((__IO uint32_t *)&hspi->Instance->TXDR) = *((const uint32_t *)hspi->pTxBuffPtr);
+                                                        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_spi.c(981): warning: cast from 'const uint8_t *' (aka 'const unsigned char *') to 'const uint16_t *' (aka 'const unsigned short *') increases required alignment from 1 to 2 [-Wcast-align]
+          *ptxdr_16bits = *((const uint16_t *)hspi->pTxBuffPtr);
+                            ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_spi.c(1125): warning: cast from 'uint8_t *' (aka 'unsigned char *') to 'uint32_t *' (aka 'unsigned int *') increases required alignment from 1 to 4 [-Wcast-align]
+        *((uint32_t *)hspi->pRxBuffPtr) = *((__IO uint32_t *)&hspi->Instance->RXDR);
+          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_spi.c(1132): warning: cast from 'uint8_t *' (aka 'unsigned char *') to 'uint32_t *' (aka 'unsigned int *') increases required alignment from 1 to 4 [-Wcast-align]
+        *((uint32_t *)hspi->pRxBuffPtr) = *((__IO uint32_t *)&hspi->Instance->RXDR);
+          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_spi.c(1177): warning: cast from 'uint8_t *' (aka 'unsigned char *') to 'uint16_t *' (aka 'unsigned short *') increases required alignment from 1 to 2 [-Wcast-align]
+        *((uint16_t *)hspi->pRxBuffPtr) = *prxdr_16bits;
+          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_spi.c(1188): warning: cast from 'uint8_t *' (aka 'unsigned char *') to 'uint16_t *' (aka 'unsigned short *') increases required alignment from 1 to 2 [-Wcast-align]
+        *((uint16_t *)hspi->pRxBuffPtr) = *prxdr_16bits;
+          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_spi.c(1194): warning: cast from 'uint8_t *' (aka 'unsigned char *') to 'uint16_t *' (aka 'unsigned short *') increases required alignment from 1 to 2 [-Wcast-align]
+        *((uint16_t *)hspi->pRxBuffPtr) = *prxdr_16bits;
+          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_spi.c(1205): warning: cast from 'uint8_t *' (aka 'unsigned char *') to 'uint16_t *' (aka 'unsigned short *') increases required alignment from 1 to 2 [-Wcast-align]
+        *((uint16_t *)hspi->pRxBuffPtr) = *prxdr_16bits;
+          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_spi.c(1433): warning: cast from 'const uint8_t *' (aka 'const unsigned char *') to 'const uint32_t *' (aka 'const unsigned int *') increases required alignment from 1 to 4 [-Wcast-align]
+        *((__IO uint32_t *)&hspi->Instance->TXDR) = *((const uint32_t *)hspi->pTxBuffPtr);
+                                                      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_spi.c(1447): warning: cast from 'uint8_t *' (aka 'unsigned char *') to 'uint32_t *' (aka 'unsigned int *') increases required alignment from 1 to 4 [-Wcast-align]
+          *((uint32_t *)hspi->pRxBuffPtr) = *((__IO uint32_t *)&hspi->Instance->RXDR);
+            ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_spi.c(1455): warning: cast from 'uint8_t *' (aka 'unsigned char *') to 'uint32_t *' (aka 'unsigned int *') increases required alignment from 1 to 4 [-Wcast-align]
+          *((uint32_t *)hspi->pRxBuffPtr) = *((__IO uint32_t *)&hspi->Instance->RXDR);
+            ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_spi.c(1493): warning: cast from 'const uint8_t *' (aka 'const unsigned char *') to 'const uint16_t *' (aka 'const unsigned short *') increases required alignment from 1 to 2 [-Wcast-align]
+        *ptxdr_16bits = *((const uint16_t *)hspi->pTxBuffPtr);
+                          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_spi.c(1511): warning: cast from 'uint8_t *' (aka 'unsigned char *') to 'uint16_t *' (aka 'unsigned short *') increases required alignment from 1 to 2 [-Wcast-align]
+          *((uint16_t *)hspi->pRxBuffPtr) = *prxdr_16bits;
+            ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_spi.c(1523): warning: cast from 'uint8_t *' (aka 'unsigned char *') to 'uint16_t *' (aka 'unsigned short *') increases required alignment from 1 to 2 [-Wcast-align]
+          *((uint16_t *)hspi->pRxBuffPtr) = *prxdr_16bits;
+            ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_spi.c(1529): warning: cast from 'uint8_t *' (aka 'unsigned char *') to 'uint16_t *' (aka 'unsigned short *') increases required alignment from 1 to 2 [-Wcast-align]
+          *((uint16_t *)hspi->pRxBuffPtr) = *prxdr_16bits;
+            ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_spi.c(1541): warning: cast from 'uint8_t *' (aka 'unsigned char *') to 'uint16_t *' (aka 'unsigned short *') increases required alignment from 1 to 2 [-Wcast-align]
+          *((uint16_t *)hspi->pRxBuffPtr) = *prxdr_16bits;
+            ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_spi.c(1932): warning: cast from 'const uint8_t *' (aka 'const unsigned char *') to 'const uint32_t *' (aka 'const unsigned int *') increases required alignment from 1 to 4 [-Wcast-align]
+      *((__IO uint32_t *)&hspi->Instance->TXDR) = *((const uint32_t *)hspi->pTxBuffPtr);
+                                                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_spi.c(1941): warning: cast from 'const uint8_t *' (aka 'const unsigned char *') to 'const uint16_t *' (aka 'const unsigned short *') increases required alignment from 1 to 2 [-Wcast-align]
+      *ptxdr_16bits = *((const uint16_t *)hspi->pTxBuffPtr);
+                        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_spi.c(3012): warning: cast from 'uint8_t *' (aka 'unsigned char *') to 'uint32_t *' (aka 'unsigned int *') increases required alignment from 1 to 4 [-Wcast-align]
+          *((uint32_t *)hspi->pRxBuffPtr) = *((__IO uint32_t *)&hspi->Instance->RXDR);
+            ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_spi.c(3019): warning: cast from 'uint8_t *' (aka 'unsigned char *') to 'uint16_t *' (aka 'unsigned short *') increases required alignment from 1 to 2 [-Wcast-align]
+          *((uint16_t *)hspi->pRxBuffPtr) = *prxdr_16bits;
+            ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_spi.c(3101): warning: empty expression statement has no effect; remove unnecessary ';' to silence this warning [-Wextra-semi-stmt]
+      __HAL_SPI_CLEAR_MODFFLAG(hspi);
+                                    ^
+../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_spi.c(3684): warning: cast from 'uint8_t *' (aka 'unsigned char *') to 'uint16_t *' (aka 'unsigned short *') increases required alignment from 1 to 2 [-Wcast-align]
+  *((uint16_t *)hspi->pRxBuffPtr) = *prxdr_16bits;
+    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_spi.c(3725): warning: cast from 'uint8_t *' (aka 'unsigned char *') to 'uint32_t *' (aka 'unsigned int *') increases required alignment from 1 to 4 [-Wcast-align]
+  *((uint32_t *)hspi->pRxBuffPtr) = (*(__IO uint32_t *)&hspi->Instance->RXDR);
+    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_spi.c(3812): warning: cast from 'const uint8_t *' (aka 'const unsigned char *') to 'const uint16_t *' (aka 'const unsigned short *') increases required alignment from 1 to 2 [-Wcast-align]
+    *ptxdr_16bits = *((const uint16_t *)hspi->pTxBuffPtr);
+                      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_spi.c(3859): warning: cast from 'const uint8_t *' (aka 'const unsigned char *') to 'const uint32_t *' (aka 'const unsigned int *') increases required alignment from 1 to 4 [-Wcast-align]
+    *((__IO uint32_t *)&hspi->Instance->TXDR) = *((const uint32_t *)hspi->pTxBuffPtr);
+                                                  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_spi.c(3918): warning: empty expression statement has no effect; remove unnecessary ';' to silence this warning [-Wextra-semi-stmt]
+  __HAL_SPI_CLEAR_MODFFLAG(hspi);
+                                ^
+../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_spi.c(3990): warning: empty expression statement has no effect; remove unnecessary ';' to silence this warning [-Wextra-semi-stmt]
+    __HAL_SPI_CLEAR_MODFFLAG(hspi);
+                                  ^
+35 warnings generated.
+compiling stm32h7xx_hal_spi.c...
+../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_i2c.c(324): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal.h(29): warning: In file included from...../Core/Inc\stm32h7xx_hal_conf.h(334): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal_flash.h(707): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h(179): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h(233): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h(866): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_i2c.c(324): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal.h(29): warning: In file included from...../Core/Inc\stm32h7xx_hal_conf.h(366): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal_i2c.h(215): warning: padding struct 'struct __I2C_HandleTypeDef' with 1 byte to align 'ErrorCode' [-Wpadded]
+  __IO uint32_t              ErrorCode;      /*!< I2C Error code                            */
+                             ^
+../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_i2c.c(324): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal.h(29): warning: In file included from...../Core/Inc\stm32h7xx_hal_conf.h(254): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal_dma.h(146): warning: padding struct 'struct __DMA_HandleTypeDef' with 2 bytes to align 'Parent' [-Wpadded]
+  void                            *Parent;                                                          /*!< Parent object state                           */
+                                   ^
+5 warnings generated.
+compiling stm32h7xx_hal_i2c.c...
+../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_uart.c(162): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal.h(29): warning: In file included from...../Core/Inc\stm32h7xx_hal_conf.h(334): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal_flash.h(707): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h(179): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h(233): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal_flash_ex.h(866): warning: 'USE_FLASH_ECC' is not defined, evaluates to 0 [-Wundef]
+#if (USE_FLASH_ECC == 1U)
+     ^
+../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_uart.c(162): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal.h(29): warning: In file included from...../Core/Inc\stm32h7xx_hal_conf.h(462): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal_uart.h(242): warning: padding struct 'struct __UART_HandleTypeDef' with 2 bytes to align 'FifoMode' [-Wpadded]
+  uint32_t                 FifoMode;                 /*!< Specifies if the FIFO mode is being used.
+                           ^
+../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal_uart.h(263): warning: padding struct 'struct __UART_HandleTypeDef' with 3 bytes to align 'gState' [-Wpadded]
+  __IO HAL_UART_StateTypeDef    gState;              /*!< UART state information related to global Handle management
+                                ^
+../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_uart.c(162): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal.h(29): warning: In file included from...../Core/Inc\stm32h7xx_hal_conf.h(254): warning: In file included from...../Drivers/STM32H7xx_HAL_Driver/Inc\stm32h7xx_hal_dma.h(146): warning: padding struct 'struct __DMA_HandleTypeDef' with 2 bytes to align 'Parent' [-Wpadded]
+  void                            *Parent;                                                          /*!< Parent object state                           */
+                                   ^
+../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_uart.c(1146): warning: cast from 'const uint8_t *' (aka 'const unsigned char *') to 'const uint16_t *' (aka 'const unsigned short *') increases required alignment from 1 to 2 [-Wcast-align]
+      pdata16bits = (const uint16_t *) pData;
+                    ^~~~~~~~~~~~~~~~~~~~~~~~
+../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_uart.c(1250): warning: cast from 'uint8_t *' (aka 'unsigned char *') to 'uint16_t *' (aka 'unsigned short *') increases required alignment from 1 to 2 [-Wcast-align]
+      pdata16bits = (uint16_t *) pData;
+                    ^~~~~~~~~~~~~~~~~~
+../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_uart.c(3091): warning: enumeration values 'UART_CLOCKSOURCE_D2PCLK1', 'UART_CLOCKSOURCE_D2PCLK2', and 'UART_CLOCKSOURCE_UNDEFINED' not explicitly handled in switch [-Wswitch-enum]
+    switch (clocksource)
+            ^
+../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_uart.c(3158): warning: enumeration values 'UART_CLOCKSOURCE_D3PCLK1' and 'UART_CLOCKSOURCE_UNDEFINED' not explicitly handled in switch [-Wswitch-enum]
+    switch (clocksource)
+            ^
+../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_uart.c(3214): warning: enumeration values 'UART_CLOCKSOURCE_D3PCLK1' and 'UART_CLOCKSOURCE_UNDEFINED' not explicitly handled in switch [-Wswitch-enum]
+    switch (clocksource)
+            ^
+../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_uart.c(4104): warning: cast from 'const uint8_t *' (aka 'const unsigned char *') to 'const uint16_t *' (aka 'const unsigned short *') increases required alignment from 1 to 2 [-Wcast-align]
+      tmp = (const uint16_t *) huart->pTxBuffPtr;
+            ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_uart.c(4181): warning: cast from 'const uint8_t *' (aka 'const unsigned char *') to 'const uint16_t *' (aka 'const unsigned short *') increases required alignment from 1 to 2 [-Wcast-align]
+        tmp = (const uint16_t *) huart->pTxBuffPtr;
+              ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_uart.c(4326): warning: cast from 'uint8_t *' (aka 'unsigned char *') to 'uint16_t *' (aka 'unsigned short *') increases required alignment from 1 to 2 [-Wcast-align]
+    tmp = (uint16_t *) huart->pRxBuffPtr ;
+          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_uart.c(4590): warning: cast from 'uint8_t *' (aka 'unsigned char *') to 'uint16_t *' (aka 'unsigned short *') increases required alignment from 1 to 2 [-Wcast-align]
+      tmp = (uint16_t *) huart->pRxBuffPtr ;
+            ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+15 warnings generated.
+compiling stm32h7xx_hal_uart.c...
+"STM32H743\STM32H743.axf" - 1 Error(s), 281 Warning(s).
+Target not created.
+Build Time Elapsed:  00:00:02

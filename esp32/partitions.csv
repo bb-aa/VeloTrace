@@ -1,0 +1,6 @@
+# ePath C3 网关分区表（4 MB Flash）
+# Name,   Type, SubType,  Offset,   Size,     Flags
+# app 分区从默认 ~1 MB 扩到 1.94 MB：构建警告"分区只剩 2%"的解决方案，
+# 给后续功能（导出缓冲、诊断命令等）留足空间。
+nvs,      data, nvs,      0x9000,   0x6000,
+factory,  app,  factory,  0x10000,  0x1F0000,
